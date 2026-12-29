@@ -5,18 +5,18 @@
     {
       "name": "OStimGTA",
       "author": "charleskleinman",
-      "version": "5.8.0.3-pengvin.525285427341",
+      "version": "5.8.0.3-pengvin.526173264181",
       "library": "libostimgta.so",
       "id": "ostimgta",
       "category": "Gameplay",
       "summary": "Interactive animation & scene framework for GTA VI (native PengVIn Linux build).",
       "upstream": "https://github.com/charleskleinman/OStimGTA",
       "prebuilt": {
-        "repo": "charleskleinman/OStimGTA",
-        "tag": "v5.8.0.3-pengvin.525285427341",
-        "asset": "OStimGTA-5.8.0.3-pengvin.525285427341-linux-x86_64.tar.gz",
-        "sha256": "5ad0616cbe9c08f982154f412d9fc5c7f6afa176aa5b5f80b08549d0f600f3ad",
-        "size": 104922570
+        "repo": "nestleian/OStimGTA",
+        "tag": "v5.8.0.3-pengvin.526173264181",
+        "asset": "OStimGTA-5.8.0.3-pengvin.526173264181-linux-x86_64.tar.gz",
+        "sha256": "857d7ed341e209da72388ec5dfdeb74f01d24f39dd5379f8f03c9ef31bb7d4b3",
+        "size": 104922616
       }
     }
   ]
